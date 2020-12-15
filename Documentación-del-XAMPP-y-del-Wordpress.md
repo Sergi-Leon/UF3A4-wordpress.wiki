@@ -17,5 +17,5 @@
 ### **Las versiones utilizadas en Wordpress en local son:**
 ### -Wordpress (5.5.3)
 ### -Sistema operativo (Windows 10)
-
+# **XAMPP**
 
