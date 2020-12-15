@@ -4,17 +4,17 @@
 ### -MySQL: 5.4 o superior
 ### -PHP: 5.2 o superior
 ### Apache: No importa el sistema operativo que tengas, es decir, se puede desde cualquier sistema operativo.
-**## Documentación técnica en las lenguas oficiales**
-**### -XAMPP**
+## **Documentación técnica en las lenguas oficiales**
+### **-XAMPP**
 ### La documentación técnica del XAMPP está disponible en las lenguas: Inglés y Aleman.
-**### -Wordpress**
+### **-Wordpress**
 ### La documentación técnica del Wordpress está disponible en las lenguas: Inglés, Francés.
-**## Identificación de las versiones utilizadas en XAMPP y en Wordrpess en local**
-**### Las versiones utilizadas en XAMPP son:**
+## **Identificación de las versiones utilizadas en XAMPP y en Wordrpess en local**
+### **Las versiones utilizadas en XAMPP son:**
 ### -Apache (2.4)
 ### -MySQL (7.4)
 ### -PHP (7.4)
-**### Las versiones utilizadas en Wordpress en local son:**
+### **Las versiones utilizadas en Wordpress en local son:**
 ### -Wordpress (5.5.3)
 ### -Sistema operativo (Windows 10)
 
