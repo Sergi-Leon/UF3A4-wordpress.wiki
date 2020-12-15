@@ -19,4 +19,7 @@
 ### -Sistema operativo (Windows 10)
 # **XAMPP**
 
-![](https://github.com/Sergi-Leon/UF3A4-wordpress/blob/main/Captura.JPG)
+<p align="center">
+<img src="https://github.com/EricMolina/UF3A4-wordpress-EricMolina/blob/main/2.JPG"
+width="60%" height="60%"
+</p>
