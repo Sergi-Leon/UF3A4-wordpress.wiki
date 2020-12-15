@@ -19,3 +19,4 @@
 ### -Sistema operativo (Windows 10)
 # **XAMPP**
 
+https://github.com/Sergi-Leon/UF3A4-wordpress/blob/main/Captura.JPG
