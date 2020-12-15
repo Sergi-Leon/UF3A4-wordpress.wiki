@@ -5,9 +5,9 @@
 ### -PHP: 5.2 o superior
 ### Apache: No importa el sistema operativo que tengas, es decir, se puede desde cualquier sistema operativo.
 ## **Documentación técnica en las lenguas oficiales**
-### **XAMPP**
+### **-XAMPP**
 ### La documentación técnica del XAMPP está disponible en las lenguas: Inglés y Aleman.
-### **Wordpress**
+### **-Wordpress**
 ### La documentación técnica del Wordpress está disponible en las lenguas: Inglés, Francés.
 ## **Identificación de las versiones utilizadas en XAMPP y en Wordrpess en local**
 ### **Las versiones utilizadas en XAMPP son:**
