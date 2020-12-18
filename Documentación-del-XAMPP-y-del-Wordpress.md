@@ -24,3 +24,98 @@
 <img src="https://github.com/Sergi-Leon/UF3A4-wordpress/blob/main/Captura.JPG"
 width="60%" height="60%"
 </p>
+
+<p align="center">
+<img src="https://github.com/Sergi-Leon/UF3A4-wordpress/blob/main/Captura_2.JPG"
+width="60%" height="60%"
+</p>
+
+<p align="center">
+<img src="https://github.com/Sergi-Leon/UF3A4-wordpress/blob/main/Captura_3.JPG"
+width="60%" height="60%"
+</p>
+
+<p align="center">
+<img src="https://github.com/Sergi-Leon/UF3A4-wordpress/blob/main/Captura_4.JPG"
+width="60%" height="60%"
+</p>
+
+<p align="center">
+<img src="https://github.com/Sergi-Leon/UF3A4-wordpress/blob/main/Captura_5.JPG"
+width="60%" height="60%"
+</p>
+
+<p align="center">
+<img src="https://github.com/Sergi-Leon/UF3A4-wordpress/blob/main/Captura_6.JPG"
+width="60%" height="60%"
+</p>
+
+<p align="center">
+<img src="https://github.com/Sergi-Leon/UF3A4-wordpress/blob/main/Captura_7.JPG"
+width="60%" height="60%"
+</p>
+
+<p align="center">
+<img src="https://github.com/Sergi-Leon/UF3A4-wordpress/blob/main/Captura_8.JPG"
+width="60%" height="60%"
+</p>
+
+<p align="center">
+<img src="https://github.com/Sergi-Leon/UF3A4-wordpress/blob/main/Captura_9.JPG"
+width="60%" height="60%"
+</p>
+
+<p align="center">
+<img src="https://github.com/Sergi-Leon/UF3A4-wordpress/blob/main/Captura_10.JPG"
+width="60%" height="60%"
+</p>
+
+<p align="center">
+<img src="https://github.com/Sergi-Leon/UF3A4-wordpress/blob/main/Captura_11.JPG"
+width="60%" height="60%"
+</p>
+
+<p align="center">
+<img src="https://github.com/Sergi-Leon/UF3A4-wordpress/blob/main/Captura_12.JPG"
+width="60%" height="60%"
+</p>
+
+<p align="center">
+<img src="https://github.com/Sergi-Leon/UF3A4-wordpress/blob/main/Captura_13.JPG"
+width="60%" height="60%"
+</p>
+
+<p align="center">
+<img src="https://github.com/Sergi-Leon/UF3A4-wordpress/blob/main/Captura_14.JPG"
+width="60%" height="60%"
+</p>
+
+<p align="center">
+<img src="https://github.com/Sergi-Leon/UF3A4-wordpress/blob/main/Captura_15.JPG"
+width="60%" height="60%"
+</p>
+
+<p align="center">
+<img src="https://github.com/Sergi-Leon/UF3A4-wordpress/blob/main/Captura_16.JPG"
+width="60%" height="60%"
+</p>
+
+<p align="center">
+<img src="https://github.com/Sergi-Leon/UF3A4-wordpress/blob/main/Captura_17.JPG"
+width="60%" height="60%"
+</p>
+
+<p align="center">
+<img src="https://github.com/Sergi-Leon/UF3A4-wordpress/blob/main/Captura_18.JPG"
+width="60%" height="60%"
+</p>
+
+<p align="center">
+<img src="https://github.com/Sergi-Leon/UF3A4-wordpress/blob/main/Captura_19.JPG"
+width="60%" height="60%"
+</p>
+
+<p align="center">
+<img src="https://github.com/Sergi-Leon/UF3A4-wordpress/blob/main/Captura_20.JPG"
+width="60%" height="60%"
+</p>
