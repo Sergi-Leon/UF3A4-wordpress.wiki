@@ -55,19 +55,19 @@ XAMPP ya está listo para su instalación.
 width="60%" height="60%"
 </p>
 
-La instalación ha finalizado, y si quieres abrir XAMPP marca la casilla.
+La instalación ha finalizado, y si quieres ejecutar el XAMPP marca la casilla.
 <p align="center">
 <img src="https://github.com/Sergi-Leon/UF3A4-wordpress/blob/main/Captura_7.JPG"
 width="60%" height="60%"
 </p>
 
-
+Aquí le mostramos la pantalla principal a la hora de ejecutar el XAMPP.
 <p align="center">
 <img src="https://github.com/Sergi-Leon/UF3A4-wordpress/blob/main/Captura_8.JPG"
 width="60%" height="60%"
 </p>
 
-
+Lo primero que hay que hacer es encender el Apache y el MySQL. Para saber si ya están listos, dichos servicios estarán marcados de color verde.
 <p align="center">
 <img src="https://github.com/Sergi-Leon/UF3A4-wordpress/blob/main/Captura_9.JPG"
 width="60%" height="60%"
