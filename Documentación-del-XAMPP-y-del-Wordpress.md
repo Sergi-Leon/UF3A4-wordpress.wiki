@@ -19,7 +19,7 @@
 ### -Wordpress (5.5.3)
 ### -Sistema operativo (Windows 10)
 # **XAMPP**
-Lo primero es descargar el instalador del XAMPP.
+Comenzaremos con la instalación de XAMPP. En mi caso será con la versión 7.4.
 <p align="center">
 <img src="https://github.com/Sergi-Leon/UF3A4-wordpress/blob/main/Captura.JPG"
 width="60%" height="60%"
