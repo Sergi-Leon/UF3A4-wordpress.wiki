@@ -8,7 +8,7 @@
 ### **-XAMPP**
 ### La documentación técnica del XAMPP está disponible en las lenguas: Inglés y Aleman.
 ### **-Wordpress**
-### La documentación técnica del Wordpress está disponible en las lenguas: Inglés, Francés.
+### La documentación técnica del Wordpress está disponible en las lenguas: Inglés y Francés.
 ## **Identificación de las versiones utilizadas en XAMPP y en Wordrpess en local**
 ### **Las versiones utilizadas en XAMPP son:**
 ### -Apache (2.4)
