@@ -2,8 +2,9 @@
 ### Antes de empezar con la documentación del XAMPP y la documentación del Wordpress en local, diré algunos datos que tienes que tener en cuenta antes de la instalación y configuración del XAMPP y del Wordpress en local.
 ## **Requerimientos necesarios para instalar el gestor de contenidos XAMPP**
 ### -MySQL: 5.4 o superior
-### -PHP: 5.2 o superior
-### Apache: No importa el sistema operativo que tengas, es decir, se puede desde cualquier sistema operativo.
+### -PHP: 5.2.2 o superior
+### -phpMyAdmin: 2.10
+### -Apache: No importa el sistema operativo que tengas, es decir, se puede desde cualquier sistema operativo.
 ## **Documentación técnica en las lenguas oficiales**
 ### **-XAMPP**
 ### La documentación técnica del XAMPP está disponible en las lenguas: Inglés y Aleman.
