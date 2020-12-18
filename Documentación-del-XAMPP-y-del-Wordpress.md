@@ -18,7 +18,7 @@
 ### **Las versiones utilizadas en Wordpress en local son:**
 ### -Wordpress (5.5.3)
 ### -Sistema operativo (Windows 10)
-# **XAMPP**
+# **Instalación**
 Comenzaremos con la instalación de XAMPP. En mi caso será con la versión 7.4.
 <p align="center">
 <img src="https://github.com/Sergi-Leon/UF3A4-wordpress/blob/main/Captura.JPG"
