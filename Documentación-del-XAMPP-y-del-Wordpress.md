@@ -19,43 +19,43 @@
 ### -Wordpress (5.5.3)
 ### -Sistema operativo (Windows 10)
 # **XAMPP**
-
+Lo primero es descargar el instalador del XAMPP.
 <p align="center">
 <img src="https://github.com/Sergi-Leon/UF3A4-wordpress/blob/main/Captura.JPG"
 width="60%" height="60%"
 </p>
 
-
+Seleccionar mínimo el MySQL, Apache, PHP y phpMyAdmin. En mi caso seleccioné todos.
 <p align="center">
 <img src="https://github.com/Sergi-Leon/UF3A4-wordpress/blob/main/Captura_2.JPG"
 width="60%" height="60%"
 </p>
 
-
+Indicamos en que directorio lo guardaremos.
 <p align="center">
 <img src="https://github.com/Sergi-Leon/UF3A4-wordpress/blob/main/Captura_3.JPG"
 width="60%" height="60%"
 </p>
 
-
+Seleccionamos que lenguaje queremos.
 <p align="center">
 <img src="https://github.com/Sergi-Leon/UF3A4-wordpress/blob/main/Captura_4.JPG"
 width="60%" height="60%"
 </p>
 
-
+En esta captura te explica un poco que es Bitnami, y si quieres saber más de Bitnami marca la casilla.
 <p align="center">
 <img src="https://github.com/Sergi-Leon/UF3A4-wordpress/blob/main/Captura_5.JPG"
 width="60%" height="60%"
 </p>
 
-
+XAMPP ya está listo para su instalación.
 <p align="center">
 <img src="https://github.com/Sergi-Leon/UF3A4-wordpress/blob/main/Captura_6.JPG"
 width="60%" height="60%"
 </p>
 
-
+La instalación ha finalizado, y si quieres abrir XAMPP marca la casilla.
 <p align="center">
 <img src="https://github.com/Sergi-Leon/UF3A4-wordpress/blob/main/Captura_7.JPG"
 width="60%" height="60%"
