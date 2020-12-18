@@ -75,12 +75,6 @@ width="60%" height="60%"
 
 
 <p align="center">
-<img src="https://github.com/Sergi-Leon/UF3A4-wordpress/blob/main/Captura_10.JPG"
-width="60%" height="60%"
-</p>
-
-
-<p align="center">
 <img src="https://github.com/Sergi-Leon/UF3A4-wordpress/blob/main/Captura_11.JPG"
 width="60%" height="60%"
 </p>
