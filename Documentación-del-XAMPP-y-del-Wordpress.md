@@ -73,25 +73,25 @@ Lo primero que hay que hacer es encender el Apache y el MySQL. Para saber si ya 
 width="60%" height="60%"
 </p>
 
-
+El siguiente paso es ir a "Admin" para ejecutar nuestro phpMyAdmin.
 <p align="center">
 <img src="https://github.com/Sergi-Leon/UF3A4-wordpress/blob/main/Captura_11.JPG"
 width="60%" height="60%"
 </p>
 
-
+A continuación crearemos nuestra base de datos en "Nueva".
 <p align="center">
 <img src="https://github.com/Sergi-Leon/UF3A4-wordpress/blob/main/Captura_12.JPG"
 width="60%" height="60%"
 </p>
 
-
+Añadiremos la información necesaria para crear la base de datos.
 <p align="center">
 <img src="https://github.com/Sergi-Leon/UF3A4-wordpress/blob/main/Captura_13.JPG"
 width="60%" height="60%"
 </p>
 
-
+Y como puedes observar ya tenemos la nueva base de datos.
 <p align="center">
 <img src="https://github.com/Sergi-Leon/UF3A4-wordpress/blob/main/Captura_14.JPG"
 width="60%" height="60%"
