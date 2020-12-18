@@ -97,7 +97,7 @@ Y como puedes observar ya tenemos la nueva base de datos.
 width="60%" height="60%"
 </p>
 
-
+A continuación comenzamos con la instalación del Wordpress en local. Para ello escribimos en el navegador "localhost/wordpress".
 <p align="center">
 <img src="https://github.com/Sergi-Leon/UF3A4-wordpress/blob/main/Captura_15.JPG"
 width="60%" height="60%"
