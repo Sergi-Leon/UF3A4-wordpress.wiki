@@ -109,25 +109,31 @@ Para seguir con la instalación, haremos clic en "¡Vamos a ello! y nos mostrar�
 width="60%" height="60%"
 </p>
 
+Si a continuación le muestra en pantalla esta imagen, significa que hasta ahora ha realizado correctamente dicha instalación.
+<p align="center">
+<img src="https://github.com/Sergi-Leon/UF3A4-wordpress/blob/main/Captura_16_1.JPG"
+width="60%" height="60%"
+</p>
 
+El siguiente paso es añadir como se nombrará el dominio, en este caso se llamará "TestSergioL"; también añadiremos un usuario con el rol de administrador llamado "Sergio" y una contraseña. Por último añadiremos un correo electrónico.
 <p align="center">
 <img src="https://github.com/Sergi-Leon/UF3A4-wordpress/blob/main/Captura_17.JPG"
 width="60%" height="60%"
 </p>
 
-
+Si a continuación le muestra esta pantalla, significa que se ha realizado la instalación del WordPress en local correctamente. El paso final es introducir el usuario con dicha contraseña en la página para iniciar sesión.
 <p align="center">
 <img src="https://github.com/Sergi-Leon/UF3A4-wordpress/blob/main/Captura_18.JPG"
 width="60%" height="60%"
 </p>
 
-
+Al introducir los datos, nos direccionará a esta pantalla.
 <p align="center">
 <img src="https://github.com/Sergi-Leon/UF3A4-wordpress/blob/main/Captura_19.JPG"
 width="60%" height="60%"
 </p>
 
-
+Por último, para visualizar nuestra página web, nos direccionaremos en el apartado de "Páginas" y entramos en la página principal. 
 <p align="center">
 <img src="https://github.com/Sergi-Leon/UF3A4-wordpress/blob/main/Captura_20.JPG"
 width="60%" height="60%"
