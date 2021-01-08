@@ -97,13 +97,13 @@ Y como puedes observar ya tenemos la nueva base de datos.
 width="60%" height="60%"
 </p>
 
-A continuación comenzamos con la instalación del Wordpress en local. Para ello escribimos en el navegador "localhost/wordpress".
+A continuación comenzamos con la instalación del Wordpress en local. Para ello escribimos en el navegador "localhost/wordpress" y nos saldrá algo parecido a esta captura.
 <p align="center">
 <img src="https://github.com/Sergi-Leon/UF3A4-wordpress/blob/main/Captura_15.JPG"
 width="60%" height="60%"
 </p>
 
-
+Para seguir con la instalación, haremos clic en "¡Vamos a ello! y nos mostrará la siguiente pantalla. En dicha pantalla deberás introducir los datos requeridos para crear la base de datos. Al añadir los datos, haremos clic en "Enviar".
 <p align="center">
 <img src="https://github.com/Sergi-Leon/UF3A4-wordpress/blob/main/Captura_16.JPG"
 width="60%" height="60%"
